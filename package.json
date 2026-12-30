@@ -1,0 +1,16 @@
+{
+  "name": "pocket-ai-preview",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency Node.js preview server for Pocket AI frontend (preserves original FastAPI backend untouched).",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "node --check server.mjs && node --check frontend/app.js",
+    "lint": "node --check server.mjs && node --check frontend/app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
